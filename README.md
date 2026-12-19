@@ -1,30 +1,21 @@
-[readme.md](https://github.com/user-attachments/files/36521135/readme.md)
-# When Ripples Meet
+When Ripples Meet
 
-An interactive physics sandbox and explorable explanation about **wave interference**. Drag two wave sources around a live ripple tank, drop extra pebbles into the water, toggle Double-Slit mode, and actually *hear* constructive interference, 180° cancellation, and acoustic beats in your browser.
+I made this cool wave simulator so you can actually play around with ripples and sound waves instead of just reading about them in science class. You can drag the two wave dots around, click to drop pebbles, and turn on sound to hear them cancel each other out.
 
-Built for [Hack Club Explorables](https://hackclub.com/).
+Things you can do
 
-## What you can do
+Drag A, B, or the mic (M) around to watch the waves change.
 
-- **Drag A, B, and M:** Move the two wave sources (`A` and `B`) and the virtual microphone probe (`M`) anywhere on the canvas (works with mouse and touch).
-- **Drop Pebble Ripples:** Click or tap on empty water to spawn expanding ripples that interfere with the main waves.
-- **Live Oscilloscope:** Watch Wave A, Wave B, and their combined sum (`A+B`) in real time at the microphone's position.
-- **Quiet Zones & Wave Rays:** Toggle dashed nodal lines where waves cancel out, plus `A → M` and `B → M` measurement rays with a live path-difference readout (`Δd` in wavelengths).
-- **Double-Slit Mode:** Switch to a barrier with two adjustable openings to see classic diffraction fringes.
-- **Real-Time Audio:** Turn on **Listen at M** (powered by the Web Audio API) to hear cancellation and acoustic beating as you adjust frequency, phase, and detune.
-- **Pause & Step:** Freeze time or nudge the simulation forward frame by frame.
+Click anywhere in the water to drop a random ripple.
 
-## Running it locally
+Look at the graph at the bottom to see how wave A and B add up at M.
 
-Everything lives in a single self-contained `index.html` file—no build tools or dependencies required.
+Hit the sound button to hear the quiet spots, or mess with the detune slider so it makes a weird wobbling sound.
 
-1. Clone or download this repository.
-2. Open `index.html` directly in any modern browser (or use the **Live Server** extension in VS Code).
+Turn on Double-Slit mode to shoot waves through two gaps.
 
-## Built with
+Click Quiet Zones or Show Rays if you want to see where the waves cancel out.
 
-- HTML5 Canvas
-- Web Audio API
-- Vanilla JavaScript
-- Tailwind CSS (via CDN)
+How to open it
+
+Just open index.html in your browser, that's literally it.
